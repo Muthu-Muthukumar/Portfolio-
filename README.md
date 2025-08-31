@@ -45,4 +45,3 @@ The portfolio is deployed and accessible online at:
 👉 **[Live Demo](https://muthukumar-portpolio.netlify.app/)**
 
 
-Would you like me to also **set up deployment instructions** (Netlify / Vercel / GitHub Pages) so you can directly publish and get the live URL?
